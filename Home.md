@@ -11,11 +11,11 @@ A rail and station management system with the following functions
 
  
 ## Front End Design
-  *HTML
-  *CSS
-  *JAVASCRIPT
+  * HTML
+  * CSS
+  * JAVASCRIPT
 ## Back End Design
   * AJAX
   * PHP
 ## Database 
-   *MySql
+  * MySql
