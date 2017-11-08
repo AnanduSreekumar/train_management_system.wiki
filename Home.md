@@ -32,4 +32,3 @@ Anandu Sreekumar
   * https://www.facebook.com/anandusreekumar
   * https://www.hackerearth.com/@anandusreekumar
 
-Project Made for Open Source Programming in VIT University
